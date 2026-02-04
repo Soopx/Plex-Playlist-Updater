@@ -1,0 +1,29 @@
+playlist_size: 50
+replace_count: 8
+repeat_window_days: 60
+
+# bias the “kept” portion toward seed-artist tracks already in the output playlist
+seed_bias_ratio: 0.70
+
+popularity_floor: 40
+per_artist_track_cap: 2
+
+use_search_tracks: true
+search_tracks_per_artist: 6
+top_tracks_per_artist: 2
+
+min_appearances: 1
+candidate_artist_top_k: 60
+
+plex:
+  base_url: "https://[PLEX IP]:[PLEX PORT (usually 32400)"
+  token: "[SPOTIFY API TOKEN]"
+  playlist_id: "[PLEX PLAYLIST ID]"
+  verify_ssl: false
+  timeout: 30
+  throttle_ms: 80
+  per_seed_similar_limit: 30
+
+spotify:
+  output_playlist_id: "[SPOTIFY PLAYLIST ID]"
+  market: "GB"
